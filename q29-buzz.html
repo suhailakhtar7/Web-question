@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Buzz Number</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Buzz Number</h2>
+<button onclick="buzz()">Check</button>
+</div>
+<script>
+function buzz(){
+let n=+prompt();
+alert(n%7===0 || n%10===7?"Buzz":"Not Buzz");
+}
+</script>
+</body>
+</html>

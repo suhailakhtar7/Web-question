@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Palindrome</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Palindrome Number</h2>
+<button onclick="pal()">Check</button>
+</div>
+<script>
+function pal(){
+let n=prompt();
+alert(n===n.split("").reverse().join("")?"Palindrome":"Not Palindrome");
+}
+</script>
+</body>
+</html>

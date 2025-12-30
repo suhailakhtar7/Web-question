@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pyramid</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Pyramid Pattern</h2>
+<button onclick="pyr()">Show</button>
+</div>
+<script>
+function pyr(){
+let s="";
+for(let i=1;i<=5;i++){
+for(let j=1;j<=i;j++) s+="* ";
+s+="<br>";
+}
+document.write(s);
+}
+</script>
+</body>
+</html>

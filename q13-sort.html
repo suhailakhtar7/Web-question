@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sort Numbers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Sort Three Numbers</h2>
+<button onclick="sortNum()">Sort</button>
+</div>
+<script>
+function sortNum(){
+let arr=[+prompt(),+prompt(),+prompt()];
+arr.sort((a,b)=>a-b);
+alert(arr.join(", "));
+}
+</script>
+</body>
+</html>

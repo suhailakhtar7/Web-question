@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Guess Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Number Guessing Game</h2>
+<button onclick="guess()">Play</button>
+</div>
+<script>
+function guess(){
+let secret=7;
+let g=+prompt("Guess number");
+alert(g>secret?"Too High":g<secret?"Too Low":"Correct");
+}
+</script>
+</body>
+</html>

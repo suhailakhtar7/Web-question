@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Neon Number</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Neon Number</h2>
+<button onclick="neon()">Check</button>
+</div>
+<script>
+function neon(){
+let n=+prompt();
+let sq=n*n,sum=0;
+while(sq){sum+=sq%10;sq=Math.floor(sq/10);}
+alert(sum===n?"Neon":"Not Neon");
+}
+</script>
+</body>
+</html>

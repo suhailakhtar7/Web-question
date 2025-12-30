@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BMI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>BMI Calculator</h2>
+<button onclick="bmi()">Calculate</button>
+</div>
+<script>
+function bmi(){
+let w=+prompt("Enter weight");
+let h=+prompt("Enter height");
+alert("BMI = "+(w/(h*h)).toFixed(2));
+}
+</script>
+</body>
+</html>

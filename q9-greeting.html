@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Greeting</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Greeting Message</h2>
+<button onclick="greet()">Greet</button>
+</div>
+<script>
+function greet(){
+let h=new Date().getHours();
+alert(h<12?"Good Morning":h<17?"Good Afternoon":"Good Evening");
+}
+</script>
+</body>
+</html>

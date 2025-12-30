@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Armstrong</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Armstrong Number</h2>
+<button onclick="arm()">Check</button>
+</div>
+<script>
+function arm(){
+let n=+prompt(),t=n,s=0;
+while(t){let d=t%10;s+=d*d*d;t=Math.floor(t/10);}
+alert(s===n?"Armstrong":"Not Armstrong");
+}
+</script>
+</body>
+</html>

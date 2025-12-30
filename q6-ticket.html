@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ticket Price</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Ticket Price Calculator</h2>
+<button onclick="ticket()">Calculate</button>
+</div>
+<script>
+function ticket(){
+let age=+prompt("Enter age");
+let price= age<12?5 : age<18?10 : age<60?20 : 15;
+alert("Ticket Price: "+price);
+}
+</script>
+</body>
+</html>

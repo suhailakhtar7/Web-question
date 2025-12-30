@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Closest to 100</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Closest to 100</h2>
+<button onclick="close100()">Check</button>
+</div>
+<script>
+function close100(){
+let a=+prompt(),b=+prompt();
+alert(Math.abs(100-a)<Math.abs(100-b)?a:b);
+}
+</script>
+</body>
+</html>

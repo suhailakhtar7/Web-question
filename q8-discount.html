@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Discount</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Discount Calculator</h2>
+<button onclick="discount()">Calculate</button>
+</div>
+<script>
+function discount(){
+let amt=+prompt("Enter amount");
+let d= amt>=100?20 : amt>=50?10 : 0;
+alert("Discount: "+d);
+}
+</script>
+</body>
+</html>

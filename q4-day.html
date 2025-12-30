@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Day of Week</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Day of the Week</h2>
+<button onclick="day()">Show Day</button>
+</div>
+<script>
+function day(){
+let d=+prompt("Enter day number (1-7)");
+switch(d){
+case 1: alert("Monday"); break;
+case 2: alert("Tuesday"); break;
+case 3: alert("Wednesday"); break;
+case 4: alert("Thursday"); break;
+case 5: alert("Friday"); break;
+case 6: alert("Saturday"); break;
+case 7: alert("Sunday"); break;
+default: alert("Invalid Day");
+}
+}
+</script>
+</body>
+</html>

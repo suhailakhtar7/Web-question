@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Factorial</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Factorial</h2>
+<button onclick="fact()">Calculate</button>
+</div>
+<script>
+function fact(){
+let n=+prompt("Enter number");
+let f=1;
+for(let i=1;i<=n;i++) f*=i;
+alert("Factorial = "+f);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Leap Year</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Leap Year</h2>
+<button onclick="leap()">Check</button>
+</div>
+<script>
+function leap(){
+let y=+prompt("Enter year");
+alert((y%4===0 && y%100!==0)||y%400===0?"Leap Year":"Not Leap Year");
+}
+</script>
+</body>
+</html>

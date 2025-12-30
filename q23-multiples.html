@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sum of Multiples</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Sum of 3 & 5</h2>
+<button onclick="multi()">Calculate</button>
+</div>
+<script>
+function multi(){
+let s=0;
+for(let i=1;i<1000;i++)
+if(i%3===0||i%5===0) s+=i;
+alert("Sum = "+s);
+}
+</script>
+</body>
+</html>
